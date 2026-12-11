@@ -3,9 +3,9 @@ import dotenv from "dotenv";
 
 dotenv.config();
 
-const {POOL} = pg;
+const {Pool} = pg;
 
-const pool = new POOL({
+const pool = new Pool({
     connectionString:process.env.DATABASE_URL || "postgresql://wiremit:wiremit_dev_password@localhost:5432/wiremit_demo",
 });
 
